@@ -1,0 +1,328 @@
+/* style.css */
+
+/* عام */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+    direction: rtl;
+    color: #333;
+}
+
+/* الهيدر */
+header {
+    background-color: #1565c0;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1, header span {
+    margin: 0;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+header nav a, header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    padding: 8px 15px;
+    background-color: #1976d2;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+header nav a:hover, header a:hover {
+    background-color: #004ba0;
+}
+
+/* الرئيسي */
+main {
+    background-color: white;
+    max-width: 700px;
+    margin: 30px auto 0;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* العناوين */
+h1, h2 {
+    text-align: center;
+    color: #1565c0;
+    margin-bottom: 25px;
+}
+
+/* الفورم */
+form {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+form label {
+    flex: 1 0 100%;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+form input[type="text"],
+form input[type="number"],
+form select,
+form input[type="date"] {
+    flex: 1 0 45%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+form input[type="submit"],
+form button {
+    flex: 1 0 100%;
+    background-color: #1565c0;
+    color: white;
+    font-weight: 700;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 18px;
+}
+
+form input[type="submit"]:hover,
+form button:hover {
+    background-color: #0d3d7a;
+}
+
+/* الجداول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    font-size: 16px;
+}
+
+th {
+    background-color: #1565c0;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f5faff;
+}
+
+/* روابط الحذف */
+.delete-link {
+    color: #e53935;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.delete-link:hover {
+    color: #b71c1c;
+}
+
+/* رسائل الخطأ والنجاح */
+.message {
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.success {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* تنسيق صفحة القراءات (inputs في سطر واحد) */
+.readings-row {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.readings-row label {
+    width: 120px;
+    font-weight: 600;
+}
+
+.readings-row input[type="number"] {
+    width: 100px;
+    padding: 5px;
+    font-size: 16px;
+}
+
+.readings-row input[readonly] {
+    background-color: #eee;
+    cursor: default;
+}
+
+/* صناديق المنتجات والمضخات */
+.product-box {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px #ccc;
+}
+
+.product-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.pump-title {
+    font-weight: bold;
+    color: #2980b9;
+    margin-top: 15px;
+}
+
+.arm-block {
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.arm-block label {
+    display: inline-block;
+    width: 120px;
+}
+
+/* روابط التنقل أسفل الصفحة */
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #1565c0;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #1565c0;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.back-link:hover {
+    background-color: #1565c0;
+    color: white;
+}
+/* صفحة تسجيل الدخول */
+.login-page {
+    font-family: Arial, sans-serif;
+    background: #e3f2fd;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-header {
+    background: #1565c0;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: center;
+}
+.login-header h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 40px;
+}
+.login-form-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.login-form-container form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form-container form h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.login-form-container input[type="text"],
+.login-form-container input[type="password"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.login-form-container input[type="submit"] {
+    background-color: #2c3e50;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.login-form-container input[type="submit"]:hover {
+    background-color: #1a252f;
+}
+
+.message.error {
+    background-color: #f44336;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.login-footer {
+    background: #1565c0;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
